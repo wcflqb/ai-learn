@@ -1,0 +1,13 @@
+# Python 缓存与编译产物
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+.venv/
+venv/
+
+# 编辑器/系统临时文件
+.vscode/
+.DS_Store
+Thumbs.db
